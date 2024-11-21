@@ -21,6 +21,7 @@ f: Double => Double
 a: Double
 
 b: Double
+
 Funciones a resolver
 ```scala
 val f1:Double => Double = (x:Double)=> -math.pow(x,2) +8 * x -12
