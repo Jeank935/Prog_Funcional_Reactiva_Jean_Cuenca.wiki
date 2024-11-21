@@ -15,9 +15,12 @@ Preguntas:
 def integracion(f: Double => Double, a: Double, b: Double): Double
 
 2.Los parametros que va a recibir la función, en este caso como lo declare van a ser los siguientes:
+
 f: Double => Double
+
 a: Double
- b: Double
+
+b: Double
 Funciones a resolver
 ```scala
 val f1:Double => Double = (x:Double)=> -math.pow(x,2) +8 * x -12
