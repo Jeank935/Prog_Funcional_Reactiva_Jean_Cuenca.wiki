@@ -1,4 +1,4 @@
-Prog_Funcional_Reactiva_Jean_Cuenca 
+Programacion Funcional y Reactiva Jean Cuenca 
 # Prog_Funcional_Reactiva_Jean_Cuenca
 ## TAREA DE CONSULTA
 METODO SIMPSON
