@@ -2,13 +2,20 @@ Prog_Funcional_Reactiva_Jean_Cuenca
 # Prog_Funcional_Reactiva_Jean_Cuenca
 ## TAREA DE CONSULTA
 METODO SIMPSON
-Funcion Integracion
+CREACION Funcion Integracion
 ```scala
 def integracion(f: Double => Double, a: Double, b: Double): Double = {
   val x2 = (a + b) / 2
   (b-a) * (f(a) + 4*f(x2) + f(b))/ 6
 }
 ```
+Preguntas:
+1. El tipo de dato que devolvera la función va a ser uno del tipo Double o como lo declaramos será:
+def integracion(f: Double => Double, a: Double, b: Double): Double
+2.Los parametros que va a recibir la función, en este caso como lo declare van a ser los siguientes:
+f: Double => Double
+a: Double
+ b: Double
 Funciones a resolver
 ```scala
 val f1:Double => Double = (x:Double)=> -math.pow(x,2) +8 * x -12
