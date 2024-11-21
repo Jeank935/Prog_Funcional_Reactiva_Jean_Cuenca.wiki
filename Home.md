@@ -11,7 +11,9 @@ def integracion(f: Double => Double, a: Double, b: Double): Double = {
 ```
 Preguntas:
 1. El tipo de dato que devolvera la función va a ser uno del tipo Double o como lo declaramos será:
+
 def integracion(f: Double => Double, a: Double, b: Double): Double
+
 2.Los parametros que va a recibir la función, en este caso como lo declare van a ser los siguientes:
 f: Double => Double
 a: Double
